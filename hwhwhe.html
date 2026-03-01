@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hadiah Spesial 🎁</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  img {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+  }
+  #err {
+    color: white;
+    font-family: sans-serif;
+    font-size: 14px;
+    display: none;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <img id="gambar" src="01258201db1a7219c10861689694f55.jpg" alt="img">
+  <div id="err">Fuck<br>You.</div>
+  <script>
+    const img = document.getElementById('gambar');
+    img.onerror = function() {
+      img.style.display = 'none';
+      document.getElementById('err').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
